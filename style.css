@@ -80,6 +80,54 @@ p {
   outline-offset: 3px;
 }
 
+.logo-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 11000;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+  background: #050607;
+  opacity: 1;
+  transition: opacity 350ms ease;
+}
+
+.logo-intro[hidden] {
+  display: none;
+}
+
+.logo-intro.is-closing {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.logo-intro-video {
+  width: min(100%, 900px);
+  max-height: calc(100vh - 3rem);
+  object-fit: contain;
+}
+
+.logo-intro-skip {
+  position: absolute;
+  right: max(1.25rem, env(safe-area-inset-right));
+  bottom: max(1.25rem, env(safe-area-inset-bottom));
+  min-height: 44px;
+  padding: 0.6rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  border-radius: 999px;
+  background: rgba(5, 6, 7, 0.75);
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.logo-intro-skip:hover,
+.logo-intro-skip:focus-visible {
+  background: #fff;
+  color: #050607;
+}
+
 .container {
   max-width: 1180px;
 }

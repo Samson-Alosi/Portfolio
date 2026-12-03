@@ -1,4 +1,56 @@
 document.addEventListener("DOMContentLoaded", function () {
+  const logoIntro = document.getElementById("logo-intro");
+  const logoIntroVideo = document.getElementById("logo-intro-video");
+  const logoIntroSkip = document.getElementById("logo-intro-skip");
+
+  if (logoIntro && logoIntroVideo && logoIntroSkip) {
+    const closeLogoIntro = function () {
+      if (logoIntro.hidden || logoIntro.classList.contains("is-closing")) {
+        return;
+      }
+
+      window.clearTimeout(logoIntroTimeout);
+      logoIntro.classList.add("is-closing");
+      logoIntroVideo.pause();
+      window.setTimeout(function () {
+        logoIntro.hidden = true;
+        logoIntro.setAttribute("aria-hidden", "true");
+        logoIntro.classList.remove("is-closing");
+        document.querySelector(".navbar-brand")?.focus({ preventScroll: true });
+      }, 350);
+    };
+
+    const logoIntroTimeout = window.setTimeout(closeLogoIntro, 6000);
+
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      window.clearTimeout(logoIntroTimeout);
+      logoIntro.hidden = true;
+      logoIntro.setAttribute("aria-hidden", "true");
+    } else {
+      logoIntro.hidden = false;
+      logoIntro.removeAttribute("aria-hidden");
+      logoIntroSkip.focus({ preventScroll: true });
+      logoIntroSkip.addEventListener("click", closeLogoIntro, { once: true });
+      logoIntroVideo.addEventListener("ended", closeLogoIntro, { once: true });
+      logoIntroVideo.addEventListener("error", function () {
+        console.warn("The homepage logo intro video could not be loaded.");
+        closeLogoIntro();
+      }, { once: true });
+
+      const playback = logoIntroVideo.play();
+      if (playback) {
+        playback.catch(function (error) {
+          if (logoIntro.classList.contains("is-closing") || error.name === "AbortError") {
+            return;
+          }
+
+          console.warn("The homepage logo intro video could not autoplay:", error);
+          closeLogoIntro();
+        });
+      }
+    }
+  }
+
   const year = document.getElementById("year");
   if (year) {
     year.textContent = new Date().getFullYear();
