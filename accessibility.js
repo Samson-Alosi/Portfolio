@@ -1,11 +1,24 @@
 (function () {
   const storageKey = "samson-portfolio-accessibility";
+  const themeStorageKey = "samson-portfolio-theme";
   const textScales = [1, 1.1, 1.2, 1.3, 1.4, 1.5];
   const defaultSettings = {
     textScale: 1,
     highContrast: false,
     underlineLinks: false
   };
+
+  function loadTheme() {
+    try {
+      return localStorage.getItem(themeStorageKey) === "dark" ? "dark" : "light";
+    } catch (error) {
+      console.warn("Display theme could not be loaded.", error);
+      return "light";
+    }
+  }
+
+  let theme = loadTheme();
+  document.documentElement.dataset.theme = theme;
 
   function loadSettings() {
     try {
@@ -26,10 +39,6 @@
   const toolbar = document.createElement("aside");
   toolbar.className = "a11y-toolbar";
   toolbar.innerHTML = `
-    <button class="a11y-toolbar-toggle" type="button" aria-expanded="false" aria-controls="a11y-toolbar-panel">
-      <i class="fa-solid fa-universal-access" aria-hidden="true"></i>
-      <span>Accessibility</span>
-    </button>
     <section class="a11y-toolbar-panel" id="a11y-toolbar-panel" aria-labelledby="a11y-toolbar-title" hidden>
       <h2 id="a11y-toolbar-title">Accessibility options</h2>
       <div class="a11y-text-controls" role="group" aria-label="Text size">
@@ -41,10 +50,21 @@
       <button class="a11y-option" type="button" data-setting="underlineLinks" aria-pressed="false">Underline links</button>
       <button class="a11y-reset" type="button">Reset accessibility settings</button>
     </section>
+    <div class="a11y-toolbar-actions">
+      <button class="a11y-toolbar-toggle" type="button" aria-expanded="false" aria-controls="a11y-toolbar-panel">
+        <i class="fa-solid fa-universal-access" aria-hidden="true"></i>
+        <span>Accessibility</span>
+      </button>
+      <button class="a11y-theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark mode">
+        <i class="fa-solid fa-moon" aria-hidden="true"></i>
+        <span>Dark mode</span>
+      </button>
+    </div>
   `;
   document.body.appendChild(toolbar);
 
   const toggleButton = toolbar.querySelector(".a11y-toolbar-toggle");
+  const themeButton = toolbar.querySelector(".a11y-theme-toggle");
   const panel = toolbar.querySelector(".a11y-toolbar-panel");
   const textSizeOutput = toolbar.querySelector(".a11y-text-size");
   const decreaseButton = toolbar.querySelector('[data-text-size="decrease"]');
@@ -72,10 +92,33 @@
     underlineLinksButton.setAttribute("aria-pressed", String(settings.underlineLinks));
   }
 
+  function applyTheme() {
+    document.documentElement.dataset.theme = theme;
+    const isDark = theme === "dark";
+    themeButton.setAttribute("aria-pressed", String(isDark));
+    themeButton.setAttribute("aria-label", `Switch to ${isDark ? "light" : "dark"} mode`);
+    themeButton.querySelector("i").className = `fa-solid ${isDark ? "fa-sun" : "fa-moon"}`;
+    themeButton.querySelector("span").textContent = isDark ? "Light mode" : "Dark mode";
+  }
+
+  function saveTheme() {
+    try {
+      localStorage.setItem(themeStorageKey, theme);
+    } catch (error) {
+      console.warn("Display theme could not be saved.", error);
+    }
+  }
+
   toggleButton.addEventListener("click", function () {
     const isExpanded = toggleButton.getAttribute("aria-expanded") === "true";
     toggleButton.setAttribute("aria-expanded", String(!isExpanded));
     panel.hidden = isExpanded;
+  });
+
+  themeButton.addEventListener("click", function () {
+    theme = theme === "dark" ? "light" : "dark";
+    applyTheme();
+    saveTheme();
   });
 
   decreaseButton.addEventListener("click", function () {
@@ -123,4 +166,5 @@
   });
 
   applySettings();
+  applyTheme();
 })();
