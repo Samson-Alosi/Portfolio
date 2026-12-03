@@ -1368,6 +1368,53 @@ body.a11y-high-contrast .fun-fact-content a {
   color: #000 !important;
 }
 
+.back-to-top {
+  position: fixed;
+  right: 18px;
+  bottom: 82px;
+  z-index: 9998;
+  display: grid;
+  width: 52px;
+  height: 52px;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: var(--primary-dark);
+  color: #fff;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.22);
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.back-to-top[hidden] {
+  display: none;
+}
+
+.back-to-top:hover {
+  transform: translateY(-2px);
+  background: var(--primary);
+}
+
+.back-to-top:focus-visible {
+  outline: 3px solid #005fcc;
+  outline-offset: 3px;
+}
+
+.back-to-top i {
+  font-size: 1.2rem;
+}
+
+:root[data-theme="dark"] .back-to-top {
+  color: #17151b;
+}
+
+@media (max-width: 480px) {
+  .back-to-top,
+  .whatsapp-float {
+    right: 14px;
+  }
+}
+
 @media (max-width: 480px) {
   .fun-fact-card {
     gap: 0.75rem;

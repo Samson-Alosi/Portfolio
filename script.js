@@ -67,6 +67,30 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
+  if (document.querySelector(".whatsapp-float")) {
+    const backToTop = document.createElement("button");
+    backToTop.className = "back-to-top";
+    backToTop.type = "button";
+    backToTop.setAttribute("aria-label", "Back to top");
+    backToTop.innerHTML = '<i class="fa-solid fa-arrow-up" aria-hidden="true"></i>';
+    backToTop.hidden = true;
+    document.body.appendChild(backToTop);
+
+    const updateBackToTopVisibility = function () {
+      backToTop.hidden = window.scrollY < window.innerHeight;
+    };
+
+    window.addEventListener("scroll", updateBackToTopVisibility, { passive: true });
+    updateBackToTopVisibility();
+
+    backToTop.addEventListener("click", function () {
+      window.scrollTo({
+        top: 0,
+        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"
+      });
+    });
+  }
+
   const contactForm = document.querySelector(".contact-form");
   if (contactForm) {
     const saveInquiryToSupabase = async function (payload) {
