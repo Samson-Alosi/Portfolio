@@ -1,54 +1,25 @@
-# _{Application Name}_
-My Portfolio
+# Samson Alosi — Skills Portfolio
 
-#### _{Brief description of application}_
-This is a simple portfolio website that describes me, my skills, past projects, and lists my contacts details (including social media)
+This repository contains my software-development portfolio: my skills, selected projects, and contact information.
 
-#### By _**{List of contributors}**_
-Samson Alosi
-## Technologies Used
+The clinical psychology website is maintained separately in the [SamClinicalPsychology repository](https://github.com/Samson-Alosi/SamClinicalPsychology) and is deployed to [samclinicalpsychologist.netlify.app](https://samclinicalpsychologist.netlify.app/).
 
-* _HTML 5
-* _CSS 3
-* _Bootstrap
-* _Javascript
+## Development
 
-## Description
+This is a static HTML, CSS, and JavaScript website. Open `index.html` in a browser or serve the repository root with a local static web server.
 
-The website structure is built on HTML 5, and styled using CSS and Bootstrap. Javascript was also use to validate various animation functions. Bootstrap was used from its CDN servers.
+The portfolio uses Bootstrap and other front-end libraries from CDNs, so an internet connection is required for those resources.
 
-## Setup/Installation Requirements
+## Project structure
 
-Bootstrap was used from the CDN servers so it requires internet connection to display styling properties.
+- `index.html`, `style.css`, and `script.js`: portfolio website
+- `assets/`: portfolio images and supporting assets
+- `Js/`: particles.js library and its demo
 
-## Known Bugs
+## GitHub Pages
 
-No bugs detected.
+The published portfolio is available at [samson-alosi.github.io/Portfolio](https://samson-alosi.github.io/Portfolio/).
 
 ## License
-MIT License
 
-Copyright (c) [2021] [Samson Alosi]
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-## Contact Information
-Github link: https://github.com/Samson-Alosi
-Facebook: https://web.facebook.com/psalm.chrisam/
-LinkedIn:https://www.linkedin.com/in/samson-alosi/
-Gmail: Psalmchrisam@gmail.com
+MIT. See [LICENSE.md](./LICENSE.md).
