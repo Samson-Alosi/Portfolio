@@ -1,7 +1,7 @@
 ---
 title: "How to recognize anxiety before it takes over your day"
 date: "2026-08-18"
-author: "Samson Alosi Obongo"
+author: "Psychologist Sam"
 excerpt: "Simple signs of anxiety and practical ways to respond before it grows overwhelming."
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/African_student_studying_at_dormitory_from_tablet_computer%2C.jpg/960px-African_student_studying_at_dormitory_from_tablet_computer%2C.jpg"
 imageAlt: "An African student studies at a tablet in a dormitory."
@@ -12,7 +12,7 @@ imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 ---
 
 <div class="article-meta">
-  <p>Samson Alosi Obongo</p>
+  <p>Psychologist Sam</p>
   <p>University of Rwanda</p>
   <p>Student Psychologist</p>
   <p>18 August 2026</p>

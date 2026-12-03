@@ -1,7 +1,7 @@
 ---
 title: "Small rituals that help reset your nervous system"
 date: "2026-08-18"
-author: "Samson Alosi Obongo"
+author: "Psychologist Sam"
 excerpt: "Gentle habits that help calm stress, increase grounding, and restore balance throughout the day."
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Kivu%2CGoma_and_Rubavu_On_Rwanda_Side.jpg/960px-Kivu%2CGoma_and_Rubavu_On_Rwanda_Side.jpg"
 imageAlt: "View across Lake Kivu toward Rubavu, Rwanda."
@@ -12,7 +12,7 @@ imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 ---
 
 <div class="article-meta">
-  <p>Samson Alosi Obongo</p>
+  <p>Psychologist Sam</p>
   <p>University of Rwanda</p>
   <p>Student Psychologist</p>
   <p>18 August 2026</p>

@@ -1,7 +1,7 @@
 ---
 title: "Five Everyday Habits/Tips for Stronger Mental and Emotional Wellbeing"
 date: "2026-11-26"
-author: "Samson Alosi Obongo"
+author: "Psychologist Sam"
 excerpt: "Five practical, evidence-informed habits for stronger mental and emotional wellbeing: relationships, movement, sleep, kindness and learning, and mindfulness."
 featured: "false"
 image: "../assets/blog-images/five-everyday-habits-for-stronger-mental-and-emotional-wellbeing.png"
@@ -13,7 +13,7 @@ imageLicenseUrl: "../assets/blog-images/five-everyday-habits-for-stronger-mental
 ---
 
 <div class="article-meta">
-  <p>Samson Alosi Obongo</p>
+  <p>Psychologist Sam</p>
   <p>University of Rwanda</p>
   <p>Student Psychologist</p>
   <p>26 November 2026</p>

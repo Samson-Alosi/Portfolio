@@ -1,7 +1,7 @@
 ---
 title: "How exercise supports mental and physical health"
 date: "2026-11-12"
-author: "Samson Alosi Obongo"
+author: "Psychologist Sam"
 excerpt: "Explore how regular movement can support mood, sleep, strength, heart health, and everyday wellbeing."
 image: "https://upload.wikimedia.org/wikipedia/commons/9/92/WRAIR-Africa_hosts_Army_Ten_Miler_Shadow_Run_in_Western_Kenya_%289468240%29.jpg"
 imageAlt: "Participants take part in a running event in western Kenya."
@@ -12,7 +12,7 @@ imageLicenseUrl: "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-
 ---
 
 <div class="article-meta">
-  <p>Samson Alosi Obongo</p>
+  <p>Psychologist Sam</p>
   <p>University of Rwanda</p>
   <p>Student Psychologist</p>
   <p>12 November 2026</p>

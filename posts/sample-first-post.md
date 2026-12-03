@@ -1,7 +1,7 @@
 ---
 title: "Understanding anxiety: small steps you can take"
 date: "2026-08-18"
-author: "Samson Alosi Obongo"
+author: "Psychologist Sam"
 excerpt: "Practical ways to notice and manage early anxiety signs."
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/African_students_preparing_for_a_test.jpg/960px-African_students_preparing_for_a_test.jpg"
 imageAlt: "African students preparing together for a test."

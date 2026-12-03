@@ -1,7 +1,7 @@
 ---
 title: "A two-minute stress check-in: notice, pause, choose one small step"
 date: "2026-11-23"
-author: "Samson Alosi Obongo"
+author: "Psychologist Sam"
 excerpt: "A brief, private reflection tool to notice what feels difficult and choose one gentle next step. It is not a test or diagnosis."
 featured: "true"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Nyungwe_National_Park.jpg/960px-Nyungwe_National_Park.jpg"
@@ -13,7 +13,7 @@ imageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 ---
 
 <div class="article-meta">
-  <p>Samson Alosi Obongo</p>
+  <p>Psychologist Sam</p>
   <p>University of Rwanda</p>
   <p>Student Psychologist</p>
   <p>23 November 2026</p>
