@@ -58,7 +58,7 @@ p {
 }
 
 .section {
-  padding: 72px 0;
+  padding: 60px 0;
 }
 
 .skip-link {
@@ -542,14 +542,14 @@ p {
 }
 
 .section-heading {
-  margin-bottom: 2.25rem;
+  margin-bottom: 1.25rem;
 }
 
 .service-grid,
 .blog-grid,
 .testimonial-grid,
 .approach-grid {
-  margin-top: 2rem;
+  margin-top: 1.25rem;
 }
 
 .service-card {
@@ -942,6 +942,24 @@ p {
   bottom: 1rem;
   z-index: 11000;
   font-family: "Inter", sans-serif;
+}
+
+@media (max-width: 767px) {
+  .a11y-toolbar {
+    position: static;
+    width: fit-content;
+    max-width: 100%;
+    margin: 1rem auto;
+    padding: 0 0.75rem;
+  }
+
+  .a11y-toolbar-actions {
+    justify-content: center;
+  }
+
+  .a11y-toolbar button {
+    min-height: 42px;
+  }
 }
 
 .a11y-toolbar-actions {
@@ -1536,6 +1554,7 @@ blockquote footer {
 
 .helpline-section {
   background: linear-gradient(180deg, #f7f0ee 0%, #f3e8e3 100%);
+  padding-top: 48px;
 }
 
 .crisis-alert {
@@ -1543,7 +1562,7 @@ blockquote footer {
   grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: center;
   gap: 1.1rem;
-  margin: 2rem auto 0;
+  margin: 1.25rem auto 0;
   padding: 1.25rem 1.5rem;
   border: 2px solid #9a3e48;
   border-radius: 20px;
@@ -1617,7 +1636,7 @@ blockquote footer {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 1.2rem;
-  margin-top: 2rem;
+  margin-top: 1.25rem;
 }
 
 .helpline-card {
@@ -1677,7 +1696,7 @@ blockquote footer {
 }
 
 .helpline-note {
-  margin-top: 2rem;
+  margin-top: 1.25rem;
   background: rgba(122, 79, 88, 0.08);
   border: 1px solid rgba(122, 79, 88, 0.12);
   border-radius: 18px;
@@ -2054,8 +2073,16 @@ blockquote footer {
 }
 
 @media (max-width: 767px) {
+  body {
+    padding-bottom: calc(5rem + env(safe-area-inset-bottom));
+  }
+
   .section {
-    padding: 56px 0;
+    padding: 44px 0;
+  }
+
+  .helpline-section {
+    padding-top: 36px;
   }
 
   .related-posts {
