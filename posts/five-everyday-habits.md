@@ -4,12 +4,12 @@ date: "2026-11-26"
 author: "Psychologist Sam"
 excerpt: "Five practical, evidence-informed habits for stronger mental and emotional wellbeing: relationships, movement, sleep, kindness and learning, and mindfulness."
 featured: "false"
-image: "../assets/blog-images/five-everyday-habits-for-stronger-mental-and-emotional-wellbeing.png"
+image: "../assets/blog-images/five-everyday-habits-for-stronger-mental-and-emotional-wellbeing.webp"
 imageAlt: "Infographic summarising five everyday habits for stronger mental and emotional wellbeing: relationships, movement, sleep, giving and learning, and mindfulness."
 imageCredit: "Samson Alosi Obongo"
-imageSource: "../assets/blog-images/five-everyday-habits-for-stronger-mental-and-emotional-wellbeing.png"
+imageSource: "../assets/blog-images/five-everyday-habits-for-stronger-mental-and-emotional-wellbeing.webp"
 imageLicense: "Original graphic"
-imageLicenseUrl: "../assets/blog-images/five-everyday-habits-for-stronger-mental-and-emotional-wellbeing.png"
+imageLicenseUrl: "../assets/blog-images/five-everyday-habits-for-stronger-mental-and-emotional-wellbeing.webp"
 ---
 
 <div class="article-meta">
